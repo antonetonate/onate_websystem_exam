@@ -38,22 +38,6 @@ const DragonballGreeting = ({ pageTitle, name, cemail, bio, aboutme}) => {
                         <h1>{Combio}</h1> */}
                     </>
 
-
-                     )}
-
-                     {pageTitle === "Dattebayo" && (
-                    <>
-                    </>
-
-                     )}
-
-                     {pageTitle === "Contact" && (
-                    <>
-                        {/* <input type="text" value={contact} onChange={(e) => setContact(e.target.value)} />
-                        <h3>Contact: {name}</h3>
-                        <h1>{contact}</h1> */}
-                    </>
-
                      )}
 
                      

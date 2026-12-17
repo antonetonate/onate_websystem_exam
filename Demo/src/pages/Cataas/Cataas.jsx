@@ -34,16 +34,7 @@ const Cataas = () => {
   return (
     <>
       <h1>Cataas Page</h1>
-      <CataasGreetings
-        pageTitle="Cataas"
-        name="Raymark"
-        cemail="author@example.com"
-        bio="Cat lover"
-        aboutme="Exploring the Cataas API"
-      />
-      {loading && <p>Loading cats...</p>}
-      {error && <p>{error}</p>}
-      {!loading && !error && <CataasCards cataasData={data} baseUrl={baseUrl} />}
+      {data && <CataasCards cataasData={data} baseUrl={baseUrl} />}
     </>
   );
 };

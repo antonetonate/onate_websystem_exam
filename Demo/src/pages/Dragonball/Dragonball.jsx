@@ -24,8 +24,7 @@ const Dragonball = () => {
   return (
     <>
       <h1>Dragon Ball Page</h1>
-      {/* <DragonballGreeting pageTitle="Dragonball" name="Raymark" /> */}
-      <DragonballCards dragonballData={data} />
+      {data && <DragonballCards dragonballData={data} />}
     </>
   );
 };
